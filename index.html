@@ -1,84 +1,130 @@
-<!DOCTYPE HTML>
-<HTML LANG="en">
-<html>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device=width,initial-scale=1.0">
-<title>FROM</title>
-<link rel="stylesheet"href="style.css">
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<hr>
-< id="from">
-<h1 id="Logo">แบบทดสอบ</h1>
-<hr>
-‹main id="from"›
-‹input type="text" name="username"> <br>
-<label>รหัสนักศึกษา</label>
-‹input type="text" name="Student-ID"› ‹br>
-«strong><label»เพศ</label></strong>
-<label>ชาย</label>
-‹input type="radio" name="gender"›
-‹label>หญิง</label>
-‹input type="radio" name="gender"><br>
-<strong><1abe1>สังกัดคณะ</labe1><|strong>
-‹select name="group" id="group">
-<option value="-"></option>
-<option value="Science">วิทยาศาสตร์</option>
-‹option value="Computer-Science">วิทยาการคอมพิว</option>
-«option value="Education">ครุศาสตร์</option>
-<option value="Business-Administration-and-M">บริหารธุรกิจและการจัดการ</option>
-<option value="Humanities">มนุษยศาสตร์</option>
-‹option value="Industrial-Technology">เทคโนโลยีอุตสากรรม</option>
-«option value="Agriculture">เกษตรศาสตร์</option>
-<option value="Nursing">พยาบาลศาสตร์</option>
-«option value="Public-Health">สาธารณสุขศาสตร์</option>
-‹option value="Thai-Traditional-and-Alternat-medicine"> แพทย์แผนไทยและทางเลือก<option></option>
-<option value="Law">นิติศาสตร์</option>
-</ select> <br>
-<strong><p>สีที่ชอบ</p></str0ng> 
-<input type="checkbox">
-<label›สีแดง</label»
-‹input type="checkbox">
-<label›สีเขียว</label>
-<input type="checkbox">
-<label>สีน้ำเงิน</label›
-‹strong> <p>ผลไม้ที่ชื่นชอบ</p></strong>
-<input type="checkbox">
-<label>มะม่วง</label>
-‹input type="checkbox"> 
-‹label›agn</label> 
-<input type="checkbox">
-‹label>ทุเรียน</label><br>
-<input type="checkbox">
-<label>ลำใย</label>
-‹input type="checkbox"›
-‹label›ฝรั่ง</label›
-<input type="checkbox">
-<label>แตงโม</label>
-<p>อาหารที่ชื่นชอบ</p>
-<input type="checkbox">
-<label>ต้มยำกุ้ง</label>
-<input type="checkbox"›
-<label>ไข่เจียวหมูสับ</1abel»
-‹input type="checkbox">
-<label»แกงข่าไก่</label><br>
-<input type="checkbox">
-<label»แกงเขียวหวานไก่</label>
-<input type="checkbox">
-<label>ผัดไทย</label>
-<input type="checkbox">
-<label>ราดหน้าหมี่กรอบ</label»<br>
-<button id="button">บันทึก</button>
-</main> 
-‹script>
-//1 เลือกปุ่มที่มี id="btn"
-const btn = document.getElementById("btn");
-//2. สั่งให้รอรับเหตุการณ์ "คลิก" (click)
-btn. addEventListener("click", function (){
-alert("บันทึกสำเร็จ") ;
-}) ;
-</script>
-</body> 
+    <hr>
+
+    <form id="form">
+        <h1 id="Logo">แบบทดสอบ</h1>
+        <hr>
+
+        <main id="from">
+
+            <label>ชื่อผู้ใช้</label>
+            <input type="text" name="username">
+            <br><br>
+
+            <label>รหัสนักศึกษา</label>
+            <input type="text" name="Student-ID">
+            <br><br>
+
+            <strong>เพศ</strong>
+            <label>ชาย</label>
+            <input type="radio" name="gender" value="ชาย">
+
+            <label>หญิง</label>
+            <input type="radio" name="gender" value="หญิง">
+            <br><br>
+
+            <strong><label>สังกัดคณะ</label></strong>
+            <select name="group" id="group">
+                <option value="">-- เลือกคณะ --</option>
+                <option value="Science">วิทยาศาสตร์</option>
+                <option value="Computer-Science">วิทยาการคอมพิวเตอร์</option>
+                <option value="Education">ครุศาสตร์</option>
+                <option value="Business-Administration-and-M">บริหารธุรกิจและการจัดการ</option>
+                <option value="Humanities">มนุษยศาสตร์</option>
+                <option value="Industrial-Technology">เทคโนโลยีอุตสาหกรรม</option>
+                <option value="Agriculture">เกษตรศาสตร์</option>
+                <option value="Nursing">พยาบาลศาสตร์</option>
+                <option value="Public-Health">สาธารณสุขศาสตร์</option>
+                <option value="Thai-Traditional-and-Alternative-medicine">แพทย์แผนไทยและทางเลือก</option>
+                <option value="Law">นิติศาสตร์</option>
+            </select>
+            <br><br>
+
+            <strong><p>สีที่ชอบ</p></strong>
+
+            <input type="checkbox" name="color" value="สีแดง">
+            <label>สีแดง</label>
+
+            <input type="checkbox" name="color" value="สีเขียว">
+            <label>สีเขียว</label>
+
+            <input type="checkbox" name="color" value="สีน้ำเงิน">
+            <label>สีน้ำเงิน</label>
+
+            <br><br>
+
+            <strong><p>ผลไม้ที่ชื่นชอบ</p></strong>
+
+            <input type="checkbox" name="fruit" value="มะม่วง">
+            <label>มะม่วง</label>
+
+            <input type="checkbox" name="fruit" value="แอปเปิล">
+            <label>แอปเปิล</label>
+
+            <input type="checkbox" name="fruit" value="ทุเรียน">
+            <label>ทุเรียน</label>
+
+            <br>
+
+            <input type="checkbox" name="fruit" value="ลำไย">
+            <label>ลำไย</label>
+
+            <input type="checkbox" name="fruit" value="ฝรั่ง">
+            <label>ฝรั่ง</label>
+
+            <input type="checkbox" name="fruit" value="แตงโม">
+            <label>แตงโม</label>
+
+            <br><br>
+
+            <strong><p>อาหารที่ชื่นชอบ</p></strong>
+
+            <input type="checkbox" name="food" value="ต้มยำกุ้ง">
+            <label>ต้มยำกุ้ง</label>
+
+            <input type="checkbox" name="food" value="ไข่เจียวหมูสับ">
+            <label>ไข่เจียวหมูสับ</label>
+
+            <input type="checkbox" name="food" value="แกงข่าไก่">
+            <label>แกงข่าไก่</label>
+
+            <br>
+
+            <input type="checkbox" name="food" value="แกงเขียวหวานไก่">
+            <label>แกงเขียวหวานไก่</label>
+
+            <input type="checkbox" name="food" value="ผัดไทย">
+            <label>ผัดไทย</label>
+
+            <input type="checkbox" name="food" value="ราดหน้าหมี่กรอบ">
+            <label>ราดหน้าหมี่กรอบ</label>
+
+            <br><br>
+
+            <button type="button" id="button">บันทึก</button>
+
+        </main>
+    </form>
+
+    <script>
+        // เลือกปุ่มที่มี id="button"
+        const btn = document.getElementById("button");
+
+        // รอรับเหตุการณ์คลิก
+        btn.addEventListener("click", function () {
+            alert("บันทึกสำเร็จ");
+        });
+    </script>
+
+</body>
 </html>
-
-
